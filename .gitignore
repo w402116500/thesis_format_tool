@@ -1,0 +1,44 @@
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime data
+data/**
+!data/.gitkeep
+
+# User-provided local DOCX samples
+test_thesis/
+
+# Local copied DOCX helper/skill bundle; canonical project helper is docx_tool/
+docx/
+
+# Packaging artifacts
+build/
+dist/
+tmp/
+*.spec.bak
+.venv-package/
+
+# Generated planning backups / temporary artifacts
+PLANNING.md
+PLANNING.backup-*.md
+task_plan.md
+findings.md
+progress.md
+
+# Internal discussion drafts / private regression notes.
+docs/phase*.md
+docs/packaging_windows.md
+docs/*handoff*.md
+docs/*manifest*.md
+
+# Office temporary files
+~$*.docx
+~$*.pptx
+~$*.xlsx
